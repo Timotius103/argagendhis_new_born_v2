@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Argagendhis Residence — Hunian Impian Anda</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <a class="navbar-brand" href="#hero">
+                    <span style="color:var(--text)">Arga</span><span style="color:var(--gold)">gendhis</span>
+                </a>
+                <!-- Desktop Menu -->
+                <div class="d-none d-lg-flex align-items-center gap-1">
+                    <a class="nav-link" href="#siteplan">Site Plan</a>
+                    <a class="nav-link" href="#products">Produk</a>
+                    <a class="nav-link" href="#facilities">Fasilitas</a>
+                    <a class="nav-link" href="#progress">Progress</a>
+                    <a class="nav-link" href="#testimonials">Testimoni</a>
+                    <a href="#cta" class="btn-cta-nav ms-3">Pesan Sekarang</a>
+                </div>
+                <!-- Mobile -->
+                <button class="btn d-lg-none" style="color:var(--gold);font-size:1.5rem;" data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu"
+        style="background:var(--dark2);border-left:1px solid var(--border);">
+        <div class="offcanvas-header" style="border-bottom:1px solid var(--border)">
+            <span class="navbar-brand mb-0">Arga<span style="color:var(--gold)">gendhis</span></span>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="d-flex flex-column gap-2">
+                <a class="nav-link" href="#siteplan" data-bs-dismiss="offcanvas">Site Plan</a>
+                <a class="nav-link" href="#products" data-bs-dismiss="offcanvas">Produk</a>
+                <a class="nav-link" href="#facilities" data-bs-dismiss="offcanvas">Fasilitas</a>
+                <a class="nav-link" href="#progress" data-bs-dismiss="offcanvas">Progress</a>
+                <a class="nav-link" href="#testimonials" data-bs-dismiss="offcanvas">Testimoni</a>
+                <a href="#cta" class="btn-gold text-center mt-3" data-bs-dismiss="offcanvas">Pesan Sekarang</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6">
+                    <div class="hero-badge">
+                        <span class="dot"></span> Grand Launching — Harga Terbaik Terbatas
+                    </div>
+                    <h1 class="hero-title">
+                        Temukan <span class="gold">Rumah Impian</span><br />Anda di Sini
+                    </h1>
+                    <p class="hero-subtitle mt-4">
+                        Argagendhis Residence — hunian premium dengan desain modern, lingkungan asri, dan fasilitas
+                        lengkap.
+                        Investasi properti terbaik untuk masa depan keluarga Anda.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap mt-4">
+                        <a href="#siteplan" class="btn-gold">Lihat Site Plan <i class="bi bi-map ms-1"></i></a>
+                        <a href="#products" class="btn-outline-gold">Cek Tipe Rumah</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <div class="stat-num"><span class="counter" data-target="120">0</span>+</div>
+                            <div class="stat-label">UNIT TERSEDIA</div>
+                        </div>
+                        <div>
+                            <div class="stat-num"><span class="counter" data-target="4">0</span></div>
+                            <div class="stat-label">TIPE RUMAH</div>
+                        </div>
+                        <div>
+                            <div class="stat-num"><span class="counter" data-target="98">0</span>%</div>
+                            <div class="stat-label">KEPUASAN PEMBELI</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="hero-card-float">
+                            <div class="hero-img-placeholder">
+                                <i class="bi bi-buildings-fill" style="font-size:5rem;opacity:.4"></i>
+                                <div style="position:absolute;bottom:16px;left:16px;right:16px;">
+                                    <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;">
+                                        Argagendhis
+                                        Residence</div>
+                                    <div style="font-size:.85rem;color:var(--text-muted);">Lokasi Strategis · Lingkungan
+                                        Premium</div>
+                                </div>
+                            </div>
+                            <div class="row g-2 mt-2">
+                                <div class="col-4">
+                                    <div
+                                        style="background:var(--dark3);border-radius:10px;padding:10px;text-align:center">
+                                        <div style="font-size:1.1rem;font-weight:700;color:var(--gold)">36/72</div>
+                                        <div style="font-size:.72rem;color:var(--text-muted)">Tipe Minimalis</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div
+                                        style="background:var(--dark3);border-radius:10px;padding:10px;text-align:center">
+                                        <div style="font-size:1.1rem;font-weight:700;color:var(--gold)">45/90</div>
+                                        <div style="font-size:.72rem;color:var(--text-muted)">Tipe Standar</div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div
+                                        style="background:var(--dark3);border-radius:10px;padding:10px;text-align:center">
+                                        <div style="font-size:1.1rem;font-weight:700;color:var(--gold)">60/120</div>
+                                        <div style="font-size:.72rem;color:var(--text-muted)">Tipe Premium</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge floating-badge-1">
+                            <i class="bi bi-shield-check-fill" style="color:#2ECC71;font-size:1.2rem"></i>
+                            <div>
+                                <div style="font-weight:700;font-size:.85rem">SHM</div>
+                                <div style="color:var(--text-muted);font-size:.72rem">Sertifikat Resmi</div>
+                            </div>
+                        </div>
+                        <div class="floating-badge floating-badge-2">
+                            <i class="bi bi-percent" style="color:var(--gold);font-size:1.2rem"></i>
+                            <div>
+                                <div style="font-weight:700;font-size:.85rem">KPR 0%</div>
+                                <div style="color:var(--text-muted);font-size:.72rem">DP mulai 10%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SITEPLAN ===================== -->
+    <section id="siteplan">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div class="section-label">INTERAKTIF</div>
+                <h2 class="section-title">Site Plan Perumahan</h2>
+                <p class="text mt-3">Hover atau klik kapling untuk melihat detail produk, harga, dan status ketersediaan
+                </p>
+            </div>
+
+            <div class="siteplan-wrapper fade-up">
+                <!-- Legend -->
+                <div class="siteplan-legend">
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background:#2ECC71"></div> Tersedia
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background:#F39C12"></div> Indent / Booking
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background:#E74C3C"></div> Terjual
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background:#5B8CDE"></div> Fasilitas
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background:#555"></div> Jalan
+                    </div>
+                </div>
+
+                <!-- SVG Site Plan -->
+                <svg id="siteplan-svg" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background -->
+                    <rect width="900" height="620" fill="#0F1117" rx="12" />
+
+                    <!-- Green area (park) -->
+                    <rect x="20" y="20" width="860" height="580" rx="10" fill="#111520" />
+
+                    <!-- Main roads -->
+                    <!-- Horizontal main road -->
+                    <rect x="0" y="290" width="900" height="40" fill="#2A2A3A" rx="0" />
+                    <line x1="0" y1="310" x2="900" y2="310" stroke="#444" stroke-width="1" stroke-dasharray="20,10" />
+                    <!-- Vertical main road -->
+                    <rect x="430" y="0" width="40" height="620" fill="#2A2A3A" />
+                    <line x1="450" y1="0" x2="450" y2="620" stroke="#444" stroke-width="1" stroke-dasharray="20,10" />
+                    <!-- Top horizontal road -->
+                    <rect x="0" y="80" width="900" height="28" fill="#222232" />
+                    <!-- Bottom horizontal road -->
+                    <rect x="0" y="510" width="900" height="28" fill="#222232" />
+                    <!-- Left vertical road -->
+                    <rect x="100" y="0" width="28" height="620" fill="#222232" />
+                    <!-- Right vertical road -->
+                    <rect x="772" y="0" width="28" height="620" fill="#222232" />
+
+                    <!-- Road labels -->
+                    <text x="200" y="302" class="road-label" text-anchor="middle">Jalan Utama Barat</text>
+                    <text x="700" y="302" class="road-label" text-anchor="middle">Jalan Utama Timur</text>
+                    <text x="455" y="260" class="road-label" transform="rotate(-90,455,260)">Jalan Tengah</text>
+
+                    <!-- === BLOK A: Top-Left === -->
+                    <!-- A1 -->
+                    <g class="plot" data-id="A1" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 385.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="130" y="22" width="72" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="166" y="45" text-anchor="middle">A1</text>
+                        <text class="plot-sublabel" x="166" y="58" text-anchor="middle">36/72</text>
+                    </g>
+                    <!-- A2 -->
+                    <g class="plot" data-id="A2" data-type="Tipe 36/72" data-status="sold" data-price="Rp 385.000.000"
+                        data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="208" y="22" width="72" height="55" fill="#4A1515" stroke="#E74C3C"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="244" y="45" text-anchor="middle">A2</text>
+                        <text class="plot-sublabel" x="244" y="58" text-anchor="middle">36/72</text>
+                    </g>
+                    <!-- A3 -->
+                    <g class="plot" data-id="A3" data-type="Tipe 45/90" data-status="indent" data-price="Rp 520.000.000"
+                        data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="286" y="22" width="90" height="55" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="331" y="45" text-anchor="middle">A3</text>
+                        <text class="plot-sublabel" x="331" y="58" text-anchor="middle">45/90</text>
+                    </g>
+                    <!-- A4 -->
+                    <g class="plot" data-id="A4" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 520.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="482" y="22" width="90" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="527" y="45" text-anchor="middle">A4</text>
+                        <text class="plot-sublabel" x="527" y="58" text-anchor="middle">45/90</text>
+                    </g>
+                    <!-- A5 -->
+                    <g class="plot" data-id="A5" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 750.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="578" y="22" width="90" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="623" y="45" text-anchor="middle">A5</text>
+                        <text class="plot-sublabel" x="623" y="58" text-anchor="middle">60/120</text>
+                    </g>
+                    <!-- A6 -->
+                    <g class="plot" data-id="A6" data-type="Tipe 60/120" data-status="sold" data-price="Rp 750.000.000"
+                        data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="674" y="22" width="90" height="55" fill="#4A1515" stroke="#E74C3C"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="719" y="45" text-anchor="middle">A6</text>
+                        <text class="plot-sublabel" x="719" y="58" text-anchor="middle">60/120</text>
+                    </g>
+
+                    <!-- === BLOK B: Between top road & main road === -->
+                    <!-- B row 1 (left of center) -->
+                    <g class="plot" data-id="B1" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 390.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="130" y="112" width="68" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="164" y="138" text-anchor="middle">B1</text>
+                        <text class="plot-sublabel" x="164" y="152" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="B2" data-type="Tipe 36/72" data-status="indent" data-price="Rp 390.000.000"
+                        data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="204" y="112" width="68" height="60" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="238" y="138" text-anchor="middle">B2</text>
+                        <text class="plot-sublabel" x="238" y="152" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="B3" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 525.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="278" y="112" width="96" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="326" y="138" text-anchor="middle">B3</text>
+                        <text class="plot-sublabel" x="326" y="152" text-anchor="middle">45/90</text>
+                    </g>
+                    <!-- B row 1 (right of center) -->
+                    <g class="plot" data-id="B4" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 525.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="482" y="112" width="96" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="530" y="138" text-anchor="middle">B4</text>
+                        <text class="plot-sublabel" x="530" y="152" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="B5" data-type="Tipe 60/120" data-status="sold" data-price="Rp 760.000.000"
+                        data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="584" y="112" width="96" height="60" fill="#4A1515" stroke="#E74C3C"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="632" y="138" text-anchor="middle">B5</text>
+                        <text class="plot-sublabel" x="632" y="152" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="B6" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 760.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="686" y="112" width="80" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="726" y="138" text-anchor="middle">B6</text>
+                        <text class="plot-sublabel" x="726" y="152" text-anchor="middle">60/120</text>
+                    </g>
+
+                    <!-- B row 2 -->
+                    <g class="plot" data-id="B7" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 390.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="130" y="178" width="68" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="164" y="204" text-anchor="middle">B7</text>
+                        <text class="plot-sublabel" x="164" y="218" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="B8" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 390.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="204" y="178" width="68" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="238" y="204" text-anchor="middle">B8</text>
+                        <text class="plot-sublabel" x="238" y="218" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="B9" data-type="Tipe 45/90" data-status="indent" data-price="Rp 525.000.000"
+                        data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="278" y="178" width="96" height="60" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="326" y="204" text-anchor="middle">B9</text>
+                        <text class="plot-sublabel" x="326" y="218" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="B10" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 525.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="482" y="178" width="96" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="530" y="204" text-anchor="middle">B10</text>
+                        <text class="plot-sublabel" x="530" y="218" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="B11" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 760.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="584" y="178" width="96" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="632" y="204" text-anchor="middle">B11</text>
+                        <text class="plot-sublabel" x="632" y="218" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="B12" data-type="Tipe 60/120" data-status="indent"
+                        data-price="Rp 760.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="686" y="178" width="80" height="60" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="726" y="204" text-anchor="middle">B12</text>
+                        <text class="plot-sublabel" x="726" y="218" text-anchor="middle">60/120</text>
+                    </g>
+
+                    <!-- B row 3 -->
+                    <g class="plot" data-id="B13" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 390.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="130" y="244" width="68" height="42" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="164" y="261" text-anchor="middle">B13</text>
+                        <text class="plot-sublabel" x="164" y="274" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="B14" data-type="Tipe 36/72" data-status="sold" data-price="Rp 390.000.000"
+                        data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="204" y="244" width="68" height="42" fill="#4A1515" stroke="#E74C3C"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="238" y="261" text-anchor="middle">B14</text>
+                        <text class="plot-sublabel" x="238" y="274" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="B15" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 525.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="278" y="244" width="96" height="42" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="326" y="261" text-anchor="middle">B15</text>
+                        <text class="plot-sublabel" x="326" y="274" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="B16" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 525.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="482" y="244" width="96" height="42" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="530" y="261" text-anchor="middle">B16</text>
+                        <text class="plot-sublabel" x="530" y="274" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="B17" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 760.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="584" y="244" width="96" height="42" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="632" y="261" text-anchor="middle">B17</text>
+                        <text class="plot-sublabel" x="632" y="274" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="B18" data-type="Tipe 80/160" data-status="indent"
+                        data-price="Rp 1.050.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="686" y="244" width="80" height="42" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="726" y="261" text-anchor="middle">B18</text>
+                        <text class="plot-sublabel" x="726" y="274" text-anchor="middle">80/160</text>
+                    </g>
+
+                    <!-- MAIN ROAD LABEL (horizontal) -->
+                    <text x="200" y="318" class="road-label" text-anchor="middle" font-size="11">← Jalan Utama →</text>
+
+                    <!-- === BLOK C: Below main road, left === -->
+                    <g class="plot" data-id="C1" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 395.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="130" y="334" width="68" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="164" y="357" text-anchor="middle">C1</text>
+                        <text class="plot-sublabel" x="164" y="370" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="C2" data-type="Tipe 36/72" data-status="available"
+                        data-price="Rp 395.000.000" data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="204" y="334" width="68" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="238" y="357" text-anchor="middle">C2</text>
+                        <text class="plot-sublabel" x="238" y="370" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="C3" data-type="Tipe 45/90" data-status="indent" data-price="Rp 530.000.000"
+                        data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="278" y="334" width="96" height="55" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="326" y="357" text-anchor="middle">C3</text>
+                        <text class="plot-sublabel" x="326" y="370" text-anchor="middle">45/90</text>
+                    </g>
+                    <!-- Blok C right -->
+                    <g class="plot" data-id="C4" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 530.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="482" y="334" width="96" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="530" y="357" text-anchor="middle">C4</text>
+                        <text class="plot-sublabel" x="530" y="370" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="C5" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 770.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="584" y="334" width="96" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="632" y="357" text-anchor="middle">C5</text>
+                        <text class="plot-sublabel" x="632" y="370" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="C6" data-type="Tipe 80/160" data-status="available"
+                        data-price="Rp 1.060.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="686" y="334" width="80" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="726" y="357" text-anchor="middle">C6</text>
+                        <text class="plot-sublabel" x="726" y="370" text-anchor="middle">80/160</text>
+                    </g>
+
+                    <!-- Row C lower -->
+                    <g class="plot" data-id="C7" data-type="Tipe 36/72" data-status="sold" data-price="Rp 395.000.000"
+                        data-lt="72" data-lb="36" data-kt="2" data-km="1" data-carport="1">
+                        <rect class="plot-rect" x="130" y="395" width="68" height="55" fill="#4A1515" stroke="#E74C3C"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="164" y="418" text-anchor="middle">C7</text>
+                        <text class="plot-sublabel" x="164" y="431" text-anchor="middle">36/72</text>
+                    </g>
+                    <g class="plot" data-id="C8" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 530.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="204" y="395" width="96" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="252" y="418" text-anchor="middle">C8</text>
+                        <text class="plot-sublabel" x="252" y="431" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="C9" data-type="Tipe 45/90" data-status="available"
+                        data-price="Rp 530.000.000" data-lt="90" data-lb="45" data-kt="3" data-km="2" data-carport="1">
+                        <rect class="plot-rect" x="306" y="395" width="68" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="340" y="418" text-anchor="middle">C9</text>
+                        <text class="plot-sublabel" x="340" y="431" text-anchor="middle">45/90</text>
+                    </g>
+                    <g class="plot" data-id="C10" data-type="Tipe 60/120" data-status="indent"
+                        data-price="Rp 770.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="482" y="395" width="96" height="55" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="530" y="418" text-anchor="middle">C10</text>
+                        <text class="plot-sublabel" x="530" y="431" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="C11" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 770.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="584" y="395" width="96" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="632" y="418" text-anchor="middle">C11</text>
+                        <text class="plot-sublabel" x="632" y="418" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="C12" data-type="Tipe 80/160" data-status="available"
+                        data-price="Rp 1.060.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="686" y="395" width="80" height="55" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="726" y="418" text-anchor="middle">C12</text>
+                        <text class="plot-sublabel" x="726" y="431" text-anchor="middle">80/160</text>
+                    </g>
+
+                    <!-- === BLOK D: Below bottom road === -->
+                    <g class="plot" data-id="D1" data-type="Tipe 80/160" data-status="available"
+                        data-price="Rp 1.080.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="130" y="542" width="100" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="180" y="567" text-anchor="middle">D1</text>
+                        <text class="plot-sublabel" x="180" y="580" text-anchor="middle">80/160</text>
+                    </g>
+                    <g class="plot" data-id="D2" data-type="Tipe 80/160" data-status="indent"
+                        data-price="Rp 1.080.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="236" y="542" width="100" height="60" fill="#4A3500" stroke="#F39C12"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="286" y="567" text-anchor="middle">D2</text>
+                        <text class="plot-sublabel" x="286" y="580" text-anchor="middle">80/160</text>
+                    </g>
+                    <g class="plot" data-id="D3" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 780.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="342" y="542" width="82" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="383" y="567" text-anchor="middle">D3</text>
+                        <text class="plot-sublabel" x="383" y="580" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="D4" data-type="Tipe 60/120" data-status="available"
+                        data-price="Rp 780.000.000" data-lt="120" data-lb="60" data-kt="3" data-km="2" data-carport="2">
+                        <rect class="plot-rect" x="482" y="542" width="82" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="523" y="567" text-anchor="middle">D4</text>
+                        <text class="plot-sublabel" x="523" y="580" text-anchor="middle">60/120</text>
+                    </g>
+                    <g class="plot" data-id="D5" data-type="Tipe 80/160" data-status="available"
+                        data-price="Rp 1.080.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="570" y="542" width="100" height="60" fill="#1A4731" stroke="#2ECC71"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="620" y="567" text-anchor="middle">D5</text>
+                        <text class="plot-sublabel" x="620" y="580" text-anchor="middle">80/160</text>
+                    </g>
+                    <g class="plot" data-id="D6" data-type="Tipe 80/160" data-status="sold"
+                        data-price="Rp 1.080.000.000" data-lt="160" data-lb="80" data-kt="4" data-km="3"
+                        data-carport="2">
+                        <rect class="plot-rect" x="676" y="542" width="90" height="60" fill="#4A1515" stroke="#E74C3C"
+                            stroke-width="1.5" rx="4" />
+                        <text class="plot-label" x="721" y="567" text-anchor="middle">D6</text>
+                        <text class="plot-sublabel" x="721" y="580" text-anchor="middle">80/160</text>
+                    </g>
+
+                    <!-- FACILITIES -->
+                    <!-- Taman / Park -->
+                    <rect x="378" y="112" width="46" height="168" fill="#0D2E1A" stroke="#1a5c2a" stroke-width="1.5"
+                        rx="4" />
+                    <text x="401" y="185" text-anchor="middle" font-size="20" fill="#2ECC71">🌳</text>
+                    <text x="401" y="210" text-anchor="middle" class="plot-label" fill="#2ECC71">TAMAN</text>
+
+                    <!-- Clubhouse -->
+                    <rect x="378" y="334" width="98" height="116" fill="#1a1a3a" stroke="#5B8CDE" stroke-width="1.5"
+                        rx="4" />
+                    <text x="427" y="385" text-anchor="middle" font-size="20" fill="#5B8CDE">🏛️</text>
+                    <text x="427" y="408" text-anchor="middle" class="plot-label" fill="#5B8CDE">CLUBHOUSE</text>
+
+                    <!-- Masjid -->
+                    <rect x="378" y="456" width="98" height="50" fill="#1a2a1a" stroke="#5B8CDE" stroke-width="1.5"
+                        rx="4" />
+                    <text x="427" y="478" text-anchor="middle" font-size="16" fill="#5B8CDE">🕌</text>
+                    <text x="427" y="494" text-anchor="middle" class="plot-label" fill="#5B8CDE">MASJID</text>
+
+                    <!-- Taman Bermain -->
+                    <!-- <rect x="20" y="334" width="104" height="176" fill="#0D1E2E" stroke="#5B8CDE" stroke-width="1.5" rx="4"/>
+        <text x="72" y="415" text-anchor="middle" font-size="20" fill="#5B8CDE">🛝</text>
+        <text x="72" y="438" text-anchor="middle" class="plot-label" fill="#5B8CDE">TAMAN</text>
+        <text x="72" y="452" text-anchor="middle" class="plot-sublabel" fill="#5B8CDE">BERMAIN</text> -->
+
+                    <!-- Kolam Renang -->
+                    <!-- <rect x="20" y="112" width="104" height="176" fill="#0D1E2E" stroke="#5B8CDE" stroke-width="1.5" rx="4"/>
+        <text x="72" y="188" text-anchor="middle" font-size="24" fill="#5B8CDE">🏊</text>
+        <text x="72" y="212" text-anchor="middle" class="plot-label" fill="#5B8CDE">KOLAM</text>
+        <text x="72" y="226" text-anchor="middle" class="plot-sublabel" fill="#5B8CDE">RENANG</text> -->
+
+                    <!-- COMPASS -->
+                    <g transform="translate(860, 40)">
+                        <circle cx="0" cy="0" r="22" fill="var(--surface)" stroke="var(--border)" stroke-width="1" />
+                        <text x="0" y="-8" text-anchor="middle" font-size="10" fill="var(--gold)"
+                            font-weight="bold">N</text>
+                        <polygon points="0,-18 4,-4 0,0 -4,-4" fill="var(--gold)" />
+                        <polygon points="0,18 4,4 0,0 -4,4" fill="#555" />
+                    </g>
+
+                    <!-- SCALE BAR -->
+                    <g transform="translate(20, 600)">
+                        <rect x="0" y="0" width="60" height="5" fill="#555" />
+                        <rect x="0" y="0" width="30" height="5" fill="var(--gold)" />
+                        <text x="0" y="16" font-size="9" fill="#888">0</text>
+                        <text x="24" y="16" font-size="9" fill="#888">15m</text>
+                        <text x="53" y="16" font-size="9" fill="#888">30m</text>
+                    </g>
+
+                    <!-- ENTRANCE -->
+                    <rect x="380" y="596" width="140" height="22" fill="#1A2A1A" stroke="#2ECC71" stroke-width="1.5"
+                        rx="4" />
+                    <text x="450" y="612" text-anchor="middle" class="road-label" fill="#2ECC71" font-size="10">PINTU
+                        MASUK
+                        UTAMA</text>
+                </svg>
+            </div>
+
+            <!-- Siteplan Info Bar -->
+            <div class="row g-3 mt-3 fade-up">
+                <div class="col-6 col-md-3">
+                    <div
+                        style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center">
+                        <div style="font-size:1.5rem;font-weight:700;color:var(--green-badge)" id="count-available">—
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Unit Tersedia</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div
+                        style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center">
+                        <div style="font-size:1.5rem;font-weight:700;color:var(--yellow-badge)" id="count-indent">—
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Indent / Booking</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div
+                        style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center">
+                        <div style="font-size:1.5rem;font-weight:700;color:var(--red-badge)" id="count-sold">—</div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Terjual</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div
+                        style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center">
+                        <div style="font-size:1.5rem;font-weight:700;color:var(--gold)" id="count-total">—</div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Total Kapling</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLTIP -->
+    <div id="plot-tooltip">
+        <div class="tooltip-type" id="tt-type">—</div>
+        <div class="tooltip-name" id="tt-name">—</div>
+        <div class="tooltip-price" id="tt-price">—</div>
+        <span class="tooltip-status-badge" id="tt-status">—</span>
+        <hr class="tooltip-divider" />
+        <div class="tooltip-spec"><span class="tooltip-spec-label">Luas Tanah</span><span class="tooltip-spec-val"
+                id="tt-lt">—</span></div>
+        <div class="tooltip-spec"><span class="tooltip-spec-label">Luas Bangunan</span><span class="tooltip-spec-val"
+                id="tt-lb">—</span></div>
+        <div class="tooltip-spec"><span class="tooltip-spec-label">Kamar Tidur</span><span class="tooltip-spec-val"
+                id="tt-kt">—</span></div>
+        <div class="tooltip-spec"><span class="tooltip-spec-label">Kamar Mandi</span><span class="tooltip-spec-val"
+                id="tt-km">—</span></div>
+        <div class="tooltip-spec"><span class="tooltip-spec-label">Carport</span><span class="tooltip-spec-val"
+                id="tt-carport">—</span></div>
+        <button class="tooltip-btn" id="tt-btn">Hubungi Admin →</button>
+    </div>
+
+    <!-- ===================== PRODUCTS ===================== -->
+    <section id="products">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div class="section-label">PILIHAN HUNIAN</div>
+                <h2 class="section-title">Tipe Rumah Tersedia</h2>
+                <p class="text mt-3">Pilih tipe rumah yang sesuai kebutuhan dan impian keluarga Anda</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs fade-up">
+                <button class="filter-tab active" data-filter="all">Semua Tipe</button>
+                <button class="filter-tab" data-filter="36">Tipe 36</button>
+                <button class="filter-tab" data-filter="45">Tipe 45</button>
+                <button class="filter-tab" data-filter="60">Tipe 60</button>
+                <button class="filter-tab" data-filter="80">Tipe 80</button>
+            </div>
+
+            <div class="row g-4" id="product-grid">
+
+                <!-- TIPE 36/72 -->
+                <div class="col-md-6 col-lg-3 product-item fade-up" data-type="36">
+                    <div class="product-card" onclick="openOrderModal('Tipe 36/72','Rp 385.000.000')">
+                        <div class="product-img" style="background:linear-gradient(135deg,#0a2015,#1A4731)">
+                            <span style="font-size:5rem;opacity:.5">🏡</span>
+                            <div class="product-img-overlay"></div>
+                            <div class="product-tag">STARTER</div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-type">Tipe Minimalis</div>
+                            <div class="product-name">Tipe 36 / 72</div>
+                            <div class="product-price">Mulai Rp 385.000.000</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <div class="spec-val">36 m²</div>
+                                    <div class="spec-key">Bangunan</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">72 m²</div>
+                                    <div class="spec-key">Tanah</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">2 KT</div>
+                                    <div class="spec-key">1 KM</div>
+                                </div>
+                            </div>
+                            <ul class="product-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Dapur & Ruang Tamu</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 1 Carport</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Instalasi Listrik 1300W</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Sumber Air PDAM</li>
+                            </ul>
+                            <button class="btn-gold w-100"
+                                onclick="event.stopPropagation();openOrderModal('Tipe 36/72','Rp 385.000.000')">
+                                Pesan Unit Ini <i class="bi bi-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TIPE 45/90 -->
+                <div class="col-md-6 col-lg-3 product-item fade-up" data-type="45">
+                    <div class="product-card" onclick="openOrderModal('Tipe 45/90','Rp 520.000.000')">
+                        <div class="product-img" style="background:linear-gradient(135deg,#1a1000,#4A3500)">
+                            <span style="font-size:5rem;opacity:.5">🏠</span>
+                            <div class="product-img-overlay"></div>
+                            <div class="product-tag" style="background:#F39C12">POPULER</div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-type">Tipe Standar</div>
+                            <div class="product-name">Tipe 45 / 90</div>
+                            <div class="product-price">Mulai Rp 520.000.000</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <div class="spec-val">45 m²</div>
+                                    <div class="spec-key">Bangunan</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">90 m²</div>
+                                    <div class="spec-key">Tanah</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">3 KT</div>
+                                    <div class="spec-key">2 KM</div>
+                                </div>
+                            </div>
+                            <ul class="product-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Dapur + Ruang Makan</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 1 Carport Luas</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Instalasi Listrik 2200W</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Taman Depan & Belakang</li>
+                            </ul>
+                            <button class="btn-gold w-100"
+                                onclick="event.stopPropagation();openOrderModal('Tipe 45/90','Rp 520.000.000')">
+                                Pesan Unit Ini <i class="bi bi-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TIPE 60/120 -->
+                <div class="col-md-6 col-lg-3 product-item fade-up" data-type="60">
+                    <div class="product-card" onclick="openOrderModal('Tipe 60/120','Rp 750.000.000')">
+                        <div class="product-img" style="background:linear-gradient(135deg,#1a1000,#3a2500)">
+                            <span style="font-size:5rem;opacity:.5">🏘️</span>
+                            <div class="product-img-overlay"></div>
+                            <div class="product-tag" style="background:#9A7A2E">PREMIUM</div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-type">Tipe Premium</div>
+                            <div class="product-name">Tipe 60 / 120</div>
+                            <div class="product-price">Mulai Rp 750.000.000</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <div class="spec-val">60 m²</div>
+                                    <div class="spec-key">Bangunan</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">120 m²</div>
+                                    <div class="spec-key">Tanah</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">3 KT</div>
+                                    <div class="spec-key">2 KM</div>
+                                </div>
+                            </div>
+                            <ul class="product-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Ruang Keluarga Luas</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 2 Carport</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Instalasi Listrik 3500W</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Taman Luas + Gazebo</li>
+                            </ul>
+                            <button class="btn-gold w-100"
+                                onclick="event.stopPropagation();openOrderModal('Tipe 60/120','Rp 750.000.000')">
+                                Pesan Unit Ini <i class="bi bi-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TIPE 80/160 -->
+                <div class="col-md-6 col-lg-3 product-item fade-up" data-type="80">
+                    <div class="product-card" onclick="openOrderModal('Tipe 80/160','Rp 1.050.000.000')">
+                        <div class="product-img" style="background:linear-gradient(135deg,#1a0a00,#3a1800)">
+                            <span style="font-size:5rem;opacity:.5">🏰</span>
+                            <div class="product-img-overlay"></div>
+                            <div class="product-tag"
+                                style="background:linear-gradient(90deg,#C9A84C,#E8C97A);color:#0F1117">ELITE
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-type">Tipe Elite</div>
+                            <div class="product-name">Tipe 80 / 160</div>
+                            <div class="product-price">Mulai Rp 1.050.000.000</div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <div class="spec-val">80 m²</div>
+                                    <div class="spec-key">Bangunan</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">160 m²</div>
+                                    <div class="spec-key">Tanah</div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-val">4 KT</div>
+                                    <div class="spec-key">3 KM</div>
+                                </div>
+                            </div>
+                            <ul class="product-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Kamar Tidur Utama + Balkon</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 2 Carport + Garasi</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Instalasi Listrik 5500W</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Taman Mewah + Kolam Koi</li>
+                            </ul>
+                            <button class="btn-gold w-100"
+                                onclick="event.stopPropagation();openOrderModal('Tipe 80/160','Rp 1.050.000.000')">
+                                Pesan Unit Ini <i class="bi bi-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- KPR INFO -->
+            <div class="row g-3 mt-5 fade-up">
+                <div class="col-12">
+                    <div
+                        style="background:linear-gradient(135deg,var(--surface),var(--dark3));border:1px solid var(--border);border-radius:20px;padding:30px;">
+                        <div class="row align-items-center gy-3">
+                            <div class="col-md-7">
+                                <h4 style="font-family:'Playfair Display',serif;color:var(--gold)">💳 Kemudahan
+                                    Pembiayaan KPR</h4>
+                                <p class="text mb-0" style="font-size:.9rem">Tersedia berbagai skema pembayaran — tunai
+                                    keras, tunai
+                                    bertahap, dan KPR bank. DP mulai 10%, tenor hingga 30 tahun. Proses cepat, dibantu
+                                    tim marketing kami.
+                                </p>
+                            </div>
+                            <div class="col-md-5">
+                                <div class="d-flex gap-3 flex-wrap">
+                                    <div
+                                        style="background:var(--dark3);border-radius:10px;padding:14px 20px;flex:1;min-width:130px;text-align:center">
+                                        <div style="font-weight:700;font-size:1.1rem;color:var(--gold)">10%</div>
+                                        <div style="font-size:.78rem;color:var(--text-muted)">DP Minimum</div>
+                                    </div>
+                                    <div
+                                        style="background:var(--dark3);border-radius:10px;padding:14px 20px;flex:1;min-width:130px;text-align:center">
+                                        <div style="font-weight:700;font-size:1.1rem;color:var(--gold)">30 Thn</div>
+                                        <div style="font-size:.78rem;color:var(--text-muted)">Tenor Maksimal</div>
+                                    </div>
+                                    <div
+                                        style="background:var(--dark3);border-radius:10px;padding:14px 20px;flex:1;min-width:130px;text-align:center">
+                                        <div style="font-weight:700;font-size:1.1rem;color:var(--gold)">5 Bank</div>
+                                        <div style="font-size:.78rem;color:var(--text-muted)">Mitra KPR</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FACILITIES ===================== -->
+    <section id="facilities">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div class="section-label">FASILITAS</div>
+                <h2 class="section-title">Lengkap untuk Keluarga Anda</h2>
+                <p class="text mt-3">Semua yang Anda butuhkan ada di dalam satu kawasan hunian premium</p>
+            </div>
+
+            <div class="facility-grid fade-up">
+                <div class="facility-item">
+                    <span class="facility-icon">🏊</span>
+                    <div class="facility-name">Kolam Renang</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Dewasa & anak</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🏛️</span>
+                    <div class="facility-name">Clubhouse</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Fasilitas sosial</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🕌</span>
+                    <div class="facility-name">Masjid</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Dalam kawasan</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🛝</span>
+                    <div class="facility-name">Taman Bermain</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Area anak-anak</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🌳</span>
+                    <div class="facility-name">Taman Hijau</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Ruang terbuka</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🛡️</span>
+                    <div class="facility-name">One Gate System</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Keamanan 24 jam</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">📷</span>
+                    <div class="facility-name">CCTV</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Seluruh area</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">⚡</span>
+                    <div class="facility-name">Listrik PLN</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Stabil & handal</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">💧</span>
+                    <div class="facility-name">Air PDAM</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Bersih & lancar</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🛣️</span>
+                    <div class="facility-name">Jalan Paving</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Lebar & mulus</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🏃</span>
+                    <div class="facility-name">Jogging Track</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Sekeliling area</div>
+                </div>
+                <div class="facility-item">
+                    <span class="facility-icon">🏪</span>
+                    <div class="facility-name">Mini Market</div>
+                    <div style="font-size:.78rem;color:var(--text-muted);margin-top:4px">Di dalam cluster</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROGRESS ===================== -->
+    <section id="progress">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div class="section-label">PEMBANGUNAN</div>
+                <h2 class="section-title">Progress Konstruksi</h2>
+                <p class="text mt-3">Update progres pembangunan terkini — transparan untuk Anda</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 fade-up">
+                    <div class="progress-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="progress-title">Pondasi & Struktur</div>
+                            <span class="progress-pct">95%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width:95%"></div>
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Selesai hampir seluruh blok</div>
+                    </div>
+                </div>
+                <div class="col-md-6 fade-up">
+                    <div class="progress-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="progress-title">Dinding & Atap</div>
+                            <span class="progress-pct">80%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width:80%"></div>
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Blok A & B sudah selesai</div>
+                    </div>
+                </div>
+                <div class="col-md-6 fade-up">
+                    <div class="progress-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="progress-title">Instalasi Listrik & Air</div>
+                            <span class="progress-pct">70%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width:70%"></div>
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Sedang berjalan di Blok C</div>
+                    </div>
+                </div>
+                <div class="col-md-6 fade-up">
+                    <div class="progress-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="progress-title">Finishing & Cat</div>
+                            <span class="progress-pct">55%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width:55%"></div>
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Blok A hampir siap huni</div>
+                    </div>
+                </div>
+                <div class="col-md-6 fade-up">
+                    <div class="progress-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="progress-title">Jalan & Paving</div>
+                            <span class="progress-pct">85%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width:85%"></div>
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Jalan utama sudah selesai</div>
+                    </div>
+                </div>
+                <div class="col-md-6 fade-up">
+                    <div class="progress-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="progress-title">Fasilitas Umum</div>
+                            <span class="progress-pct">60%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" style="width:60%"></div>
+                        </div>
+                        <div style="font-size:.8rem;color:var(--text-muted)">Clubhouse & masjid dalam proses</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="mt-5 fade-up">
+                <h4 style="font-family:'Playfair Display',serif;margin-bottom:28px">📅 Timeline Proyek</h4>
+                <div style="position:relative;padding-left:30px;border-left:2px solid var(--border)">
+                    <div style="margin-bottom:28px;position:relative">
+                        <div
+                            style="position:absolute;left:-39px;top:2px;width:16px;height:16px;border-radius:50%;background:var(--green-badge);border:3px solid var(--dark)">
+                        </div>
+                        <div style="font-weight:700;font-size:.95rem">Q1 2024 — Groundbreaking</div>
+                        <div style="font-size:.85rem;color:var(--text-muted)">Peletakan batu pertama, mulai pembangunan
+                            pondasi
+                        </div>
+                    </div>
+                    <div style="margin-bottom:28px;position:relative">
+                        <div
+                            style="position:absolute;left:-39px;top:2px;width:16px;height:16px;border-radius:50%;background:var(--green-badge);border:3px solid var(--dark)">
+                        </div>
+                        <div style="font-weight:700;font-size:.95rem">Q3 2024 — Struktur Bangunan Selesai</div>
+                        <div style="font-size:.85rem;color:var(--text-muted)">Rangka & struktur utama semua blok selesai
+                        </div>
+                    </div>
+                    <div style="margin-bottom:28px;position:relative">
+                        <div
+                            style="position:absolute;left:-39px;top:2px;width:16px;height:16px;border-radius:50%;background:var(--yellow-badge);border:3px solid var(--dark)">
+                        </div>
+                        <div style="font-weight:700;font-size:.95rem">Q1 2025 — Finishing & Fasilitas (Sekarang)</div>
+                        <div style="font-size:.85rem;color:var(--text-muted)">Tahap akhir finishing dan pembangunan
+                            fasilitas</div>
+                    </div>
+                    <div style="margin-bottom:0;position:relative">
+                        <div
+                            style="position:absolute;left:-39px;top:2px;width:16px;height:16px;border-radius:50%;background:var(--surface2);border:3px solid var(--dark)">
+                        </div>
+                        <div style="font-weight:700;font-size:.95rem">Q3 2025 — Serah Terima Kunci</div>
+                        <div style="font-size:.85rem;color:var(--text-muted)">Unit pertama siap huni, serah terima
+                            kepada pembeli
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div class="section-label">TESTIMONI</div>
+                <h2 class="section-title">Kata Mereka yang Sudah Memilih</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 fade-up">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Proses pembelian sangat mudah, tim marketing responsif banget. Lokasi
+                            strategis dan
+                            harga sangat kompetitif dibanding perumahan lain di area yang sama."</p>
+                        <div class="testi-author">
+                            <div class="testi-avatar">AR</div>
+                            <div>
+                                <div style="font-weight:700;font-size:.9rem">Ahmad R.</div>
+                                <div style="font-size:.78rem;color:var(--text-muted)">Pembeli Tipe 45/90</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-up">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Kualitas bangunan sangat bagus, material terpilih. Fasilitas kolam renang
+                            dan taman
+                            bermain membuat anak-anak betah. Highly recommended!"</p>
+                        <div class="testi-author">
+                            <div class="testi-avatar">SR</div>
+                            <div>
+                                <div style="font-weight:700;font-size:.9rem">Sari W.</div>
+                                <div style="font-size:.78rem;color:var(--text-muted)">Pembeli Tipe 60/120</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-up">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★☆</div>
+                        <p class="testi-text">"Investasi properti terbaik yang pernah saya buat. Dalam 1 tahun nilai
+                            properti sudah
+                            naik signifikan. Tim developer sangat profesional dan transparan."</p>
+                        <div class="testi-author">
+                            <div class="testi-avatar">BH</div>
+                            <div>
+                                <div style="font-weight:700;font-size:.9rem">Budi H.</div>
+                                <div style="font-size:.78rem;color:var(--text-muted)">Investor — 2 Unit</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section id="cta">
+        <div class="container text-center" style="position:relative;z-index:1">
+            <div class="fade-up">
+                <div class="section-label" style="justify-content:center">JANGAN LEWATKAN</div>
+                <h2 class="section-title" style="max-width:600px;margin:0 auto">
+                    Promo <span style="color:var(--gold)">Grand Launching</span> Terbatas!
+                </h2>
+                <p class="text mt-3 mb-5" style="max-width:500px;margin-left:auto;margin-right:auto">
+                    Dapatkan harga spesial, bebas biaya KPR, dan bonus furnitur senilai <strong
+                        style="color:var(--gold)">Rp 50
+                        Juta</strong> untuk 20 pembeli pertama.
+                </p>
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    <button class="btn-gold" onclick="openOrderModal('Konsultasi','Gratis')">
+                        <i class="bi bi-whatsapp me-2"></i>Konsultasi Gratis via WhatsApp
+                    </button>
+                    <a href="#siteplan" class="btn-outline-gold">Lihat Site Plan</a>
+                </div>
+
+                <!-- Countdown -->
+                <div
+                    style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px 40px;display:inline-flex;gap:40px;margin-top:48px;flex-wrap:wrap;justify-content:center">
+                    <div>
+                        <div style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;color:var(--gold)"
+                            id="cd-days">00</div>
+                        <div style="font-size:.75rem;color:var(--text-muted);letter-spacing:1px">HARI</div>
+                    </div>
+                    <div style="font-size:2rem;color:var(--border);padding-top:8px">:</div>
+                    <div>
+                        <div style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;color:var(--gold)"
+                            id="cd-hours">00</div>
+                        <div style="font-size:.75rem;color:var(--text-muted);letter-spacing:1px">JAM</div>
+                    </div>
+                    <div style="font-size:2rem;color:var(--border);padding-top:8px">:</div>
+                    <div>
+                        <div style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;color:var(--gold)"
+                            id="cd-mins">00</div>
+                        <div style="font-size:.75rem;color:var(--text-muted);letter-spacing:1px">MENIT</div>
+                    </div>
+                    <div style="font-size:2rem;color:var(--border);padding-top:8px">:</div>
+                    <div>
+                        <div style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;color:var(--gold)"
+                            id="cd-secs">00</div>
+                        <div style="font-size:.75rem;color:var(--text-muted);letter-spacing:1px">DETIK</div>
+                    </div>
+                </div>
+                <div style="font-size:.8rem;color:var(--text-muted);margin-top:12px">Promo berakhir 30 Juni 2025 • Stok
+                    terbatas
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4">
+                    <div class="footer-brand">Arga<span style="color:var(--text-muted)">gendhis</span></div>
+                    <p style="color:var(--text-muted);font-size:.88rem;line-height:1.8">
+                        Hunian premium dengan konsep modern dan lingkungan asri. Wujudkan impian rumah idaman keluarga
+                        Anda bersama
+                        kami.
+                    </p>
+                    <div class="mt-3">
+                        <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-sm-4 col-lg-2">
+                    <div class="footer-label">Navigasi</div>
+                    <a href="#siteplan" class="footer-link">Site Plan</a>
+                    <a href="#products" class="footer-link">Tipe Rumah</a>
+                    <a href="#facilities" class="footer-link">Fasilitas</a>
+                    <a href="#progress" class="footer-link">Progress</a>
+                    <a href="#testimonials" class="footer-link">Testimoni</a>
+                </div>
+                <div class="col-sm-4 col-lg-3">
+                    <div class="footer-label">Tipe Rumah</div>
+                    <a href="#products" class="footer-link">Tipe 36/72 — Mulai 385 Jt</a>
+                    <a href="#products" class="footer-link">Tipe 45/90 — Mulai 520 Jt</a>
+                    <a href="#products" class="footer-link">Tipe 60/120 — Mulai 750 Jt</a>
+                    <a href="#products" class="footer-link">Tipe 80/160 — Mulai 1,05 M</a>
+                </div>
+                <div class="col-sm-4 col-lg-3">
+                    <div class="footer-label">Kontak</div>
+                    <a href="https://wa.me/6281234567890" class="footer-link"><i class="bi bi-whatsapp me-2"
+                            style="color:#25D366"></i>0812-3456-7890</a>
+                    <a href="tel:02112345678" class="footer-link"><i class="bi bi-telephone me-2"
+                            style="color:var(--gold)"></i>(021) 1234-5678</a>
+                    <a href="mailto:info@argagendhis.com" class="footer-link"><i class="bi bi-envelope me-2"
+                            style="color:var(--gold)"></i>info@argagendhis.com</a>
+                    <div class="footer-link mt-2"><i class="bi bi-geo-alt me-2" style="color:var(--gold)"></i>Jl.
+                        Argagendhis No.
+                        1<br /><span style="padding-left:22px">Kota Anda, Jawa Tengah</span></div>
+                </div>
+            </div>
+
+            <hr style="border-color:var(--border);margin:40px 0 24px" />
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                <div style="font-size:.82rem;color:var(--text-muted)">© 2025 Argagendhis Residence. All rights reserved.
+                </div>
+                <div style="font-size:.82rem;color:var(--text-muted)">
+                    <span style="color:var(--gold)">SHM</span> · IMB Lengkap · Izin Developer Resmi
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WA FLOAT -->
+    <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20dengan%20Argagendhis%20Residence.%20Bisa%20minta%20info%20lebih%20lanjut%3F"
+        class="wa-fixed" target="_blank" title="Chat WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- ===================== ORDER MODAL ===================== -->
+    <div class="modal fade" id="orderModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">🏠 Pemesanan Unit</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div style="background:var(--surface2);border-radius:10px;padding:14px 18px;margin-bottom:20px">
+                        <div style="font-size:.8rem;color:var(--text-muted)">Unit Dipilih</div>
+                        <div style="font-weight:700;font-size:1.1rem" id="modal-unit-name">—</div>
+                        <div style="color:var(--gold);font-weight:700" id="modal-unit-price">—</div>
+                    </div>
+                    <div class="mb-3">
+                        <label>Nama Lengkap *</label>
+                        <input type="text" class="form-control" id="order-name"
+                            placeholder="Masukkan nama lengkap Anda" />
+                    </div>
+                    <div class="mb-3">
+                        <label>Nomor WhatsApp *</label>
+                        <input type="tel" class="form-control" id="order-phone" placeholder="Contoh: 08123456789" />
+                    </div>
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control" id="order-email" placeholder="email@anda.com" />
+                    </div>
+                    <div class="mb-3">
+                        <label>Rencana Pembayaran</label>
+                        <select class="form-select" id="order-payment">
+                            <option value="">Pilih metode pembayaran</option>
+                            <option>Tunai Keras</option>
+                            <option>Tunai Bertahap</option>
+                            <option>KPR Bank</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label>Pesan / Pertanyaan</label>
+                        <textarea class="form-control" id="order-msg" rows="3"
+                            placeholder="Tulis pertanyaan atau kebutuhan Anda..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer" style="flex-direction:column;gap:10px">
+                    <button class="btn-gold w-100" onclick="sendWhatsApp()">
+                        <i class="bi bi-whatsapp me-2"></i>Kirim via WhatsApp ke Admin
+                    </button>
+                    <div style="font-size:.78rem;color:var(--text-muted);text-align:center">
+                        Tim kami akan menghubungi Anda dalam 1×24 jam
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
